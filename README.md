@@ -1,6 +1,6 @@
-# Professional Portfolio
+# Praful Sushil Jadhav — Professional Portfolio
 
-> **Business & Technology Systems | Business Analysis | Operations | AI & Automation**
+> **Business Operations & Systems | Business Analysis | Technology-enabled Execution**
 
 This repository is the public presentation layer for my professional work.
 
@@ -12,13 +12,17 @@ The answer is supported by **case studies, working artifacts, and one open-sourc
 
 ## Professional positioning
 
-**Primary direction:** Technical / Business Systems Analyst
+**Primary direction:** Business Operations / Business Analysis
 
-**Adjacent roles:** Business Analyst — Systems / Operations · Product Analyst · Solutions Consultant / Associate Solutions Architect · Operations Strategy Analyst
+**Adjacent roles:** Business Systems / Implementation · Operations Analysis · Solutions Delivery / Project Coordination
 
-I work at the intersection of **business operations and technology**: analysing problems and processes, translating needs into requirements, evaluating systems and technology, and improving execution through practical solutions and automation.
+I work at the intersection of **business operations and technology**: understanding workflows, clarifying needs, documenting requirements, coordinating stakeholders, evaluating practical systems options and supporting execution.
 
 My long-term identity remains entrepreneurial and ownership-oriented. The market-facing role translates those strengths into value an organisation can hire for.
+
+## Education
+
+**B.Tech, Computer Science & Engineering (CSE — AI/ML), completed 2026.**
 
 ## Proof of work
 
@@ -26,7 +30,7 @@ My long-term identity remains entrepreneurial and ownership-oriented. The market
 
 **Signal:** analysis, requirements, systems thinking, architecture reasoning and decision support.
 
-The analysis repository now contains substantive evidence from a historical modular systems project, including capability boundaries across domain, identity, authorization, data, AI, automation, APIs, governance and quality.
+The analysis repository contains documented systems reasoning on capability boundaries, dependencies, coupling, governance and implementation priorities. It is presented as analysis of historical project material, not as proof that the historical platform was deployed or production-ready.
 
 → [Read the analysis](https://github.com/Praful-Jadhav/Research-Business_analysis)
 
@@ -34,7 +38,7 @@ The analysis repository now contains substantive evidence from a historical modu
 
 **Signal:** actual engineering capability.
 
-Openmind is the **single open-source engineering project**. It is where deeper implementation work is consolidated: architecture, source code, APIs, data, security, AI, automation, testing and deployment.
+Openmind is the **selected open-source engineering project**. Its current documented increment is a provider-neutral TypeScript connection registry with automated tests. The implementation is locally tested; it is not presented as deployed or production-validated.
 
 → [Inspect Openmind](https://github.com/Praful-Jadhav/Project-Openmind)
 
