@@ -1,111 +1,75 @@
 # Praful Sushil Jadhav — Professional Portfolio
 
-> **Business Operations & Systems | Business Analysis | Technology-enabled Execution**
+> **Business Systems & Implementation | Business Process Analysis | Technology Operations**
 
-This repository is the public presentation layer for my professional work.
+This is the public presentation layer for selected professional evidence. It is designed to help recruiters and hiring managers assess one thing quickly:
 
-It is designed around one question:
+> **Can I understand a business problem, translate it into a clear workflow or system requirement, coordinate delivery, and validate what was done?**
 
-> **What problems can Praful help an organisation understand, structure, improve, and execute?**
+## Current professional direction
 
-The answer is supported by **case studies, working artifacts, and one open-source engineering project** rather than a long project catalogue.
+**Primary:** Implementation Analyst · Associate Implementation Consultant · Business Systems Analyst
 
-## Professional positioning
+**Adjacent:** ERP / CRM Functional Support · Business Process Analyst · Business Operations / Process Analyst · Solutions Delivery / Project Operations Analyst
 
-**Primary direction:** Business Operations / Business Analysis
+**Work preference:** India-wide remote first; Pune hybrid where on-site attendance is limited, predictable and worth the commute.
 
-**Adjacent roles:** Business Systems / Implementation · Operations Analysis · Solutions Delivery / Project Coordination
+**Industries:** B2B SaaS, ERP / CRM, business software, fintech and technology-enabled operations.
 
-I work at the intersection of **business operations and technology**: understanding workflows, clarifying needs, documenting requirements, coordinating stakeholders, evaluating practical systems options and supporting execution.
+## Value proposition
 
-My long-term identity remains entrepreneurial and ownership-oriented. The market-facing role translates those strengths into value an organisation can hire for.
+I connect business requirements, operational workflows and technical delivery. My experience and project evidence cover ERP workflow coordination, R&D support, day-to-day technology operations, program and training coordination, service delivery and systems analysis.
 
-## Education
+I am not presenting myself as a senior enterprise architect, a production AI/ML engineer or a code-first software developer. My professional value is in understanding the problem, making requirements and dependencies visible, coordinating stakeholders and supporting practical execution.
 
-**B.Tech, Computer Science & Engineering (CSE — AI/ML), completed 2026.**
+## Selected proof
 
-## Proof of work
+### 1. Business and Technology Analysis
 
-### Business & Technology Analysis
+**Signal:** structured analysis, requirements thinking, system boundaries, dependencies and implementation trade-offs.
 
-**Signal:** analysis, requirements, systems thinking, architecture reasoning and decision support.
-
-The analysis repository contains documented systems reasoning on capability boundaries, dependencies, coupling, governance and implementation priorities. It is presented as analysis of historical project material, not as proof that the historical platform was deployed or production-ready.
+The repository documents analysis of a historical modular application framework. It is analysis evidence—not a claim that the original application was fully implemented or deployed.
 
 → [Read the analysis](https://github.com/Praful-Jadhav/Research-Business_analysis)
 
-### Openmind
+### 2. Openmind — Provider-neutral Connection Registry
 
-**Signal:** actual engineering capability.
+**Signal:** applied technical understanding and disciplined scope.
 
-Openmind is the **selected open-source engineering project**. Its current documented increment is a provider-neutral TypeScript connection registry with automated tests. The implementation is locally tested; it is not presented as deployed or production-validated.
+The current increment implements a typed TypeScript connection model and registry, with validation, capability normalisation, provider/capability lookup, duplicate-registration protection, lifecycle operations and automated tests. It has been locally tested, not deployed or production-validated.
 
 → [Inspect Openmind](https://github.com/Praful-Jadhav/Project-Openmind)
 
-### This portfolio
+### 3. Founder-led digital service delivery
 
-**Signal:** communication and presentation.
+**Signal:** customer-facing scope, delivery and handover.
 
-The portfolio itself is a small, responsive web experience designed around human scanning: clear hierarchy, short explanations, project context, proof, and direct navigation to the underlying work.
+A completed hospitality engagement involved a single-page business website, Google Business Profile setup/optimisation work and deployment checks. The client identity remains private. No traffic, ranking, lead, booking or revenue-uplift claim is made.
 
-## Visitor path
+## Experience
 
-```text
-Understand the role
-        ↓
-See selected proof
-        ↓
-Read the analysis
-        ↓
-Inspect Openmind
-        ↓
-Review the reasoning and implementation
-```
+- **Adroit Engineering — Research & Development Officer Intern (Nov 2024–Aug 2025):** ERP workflow coordination, process mapping support, validation tracking, documentation and stakeholder updates.
+- **Hightech / operations and training assignments (2025–2026):** scheduling, resource coordination, program operations, user/learner support, follow-ups and operational records. Exact employer relationship and chronology are not represented as a continuous full-time role.
+- **Technical operations (from Jul 2026):** practical IT operations, troubleshooting, maintenance and issue follow-up. Formal designation and employing entity require current documentary confirmation.
+- **IGM Computers — earlier part-time work during studies:** technical support, system setup, troubleshooting and training/lab assistance.
 
-The presentation layer should reduce cognitive load, not hide the evidence behind visual decoration.
+## Education
 
-## Audience-specific value
+- **B.Tech, Computer Science & Engineering (CSE — AI/ML), completed 2026**
+- **Diploma, Computer Engineering, 2020–2023**
 
-**Recruiter / hiring manager** — quickly understand role fit and see concrete evidence.
+## Work method
 
-**Business / operations leader** — understand the problem, implications, decisions and practical value.
-
-**Product professional** — follow requirements, workflows, trade-offs and prioritisation.
-
-**Engineer / architect** — move directly to Openmind and inspect the technical evidence.
-
-**Senior authority** — evaluate decision quality, scope control, evidence discipline and execution maturity.
+**Context → problem → current state → requirements → options → trade-offs → recommendation → coordination → validation.**
 
 ## Evidence discipline
 
-Every artifact distinguishes between:
-
-- **Observed** — supported by evidence
-- **Assumed** — provisional
-- **Proposed** — recommendation or design
-- **Implemented** — working code exists
-- **Tested** — defined tests executed
-- **Validated** — evidence supports the result
-
-No invented users, revenue, adoption, production scale, security guarantees or business impact.
-
-## Design principles
-
-- Content before decoration
-- Strong hierarchy before visual effects
-- Short sections and meaningful whitespace
-- Real project context before technology lists
-- Accessible navigation
-- Responsive layout
-- Natural professional keywords without keyword stuffing
-- Direct paths from claims to evidence
-
-## Current status
-
-**Active — portfolio foundation and proof-of-work presentation.**
-
-The historical project corpus remains a private evidence reservoir. Only work that strengthens the public narrative is promoted.
+- Observed, proposed, implemented, tested and validated are different statuses.
+- Code and tests prove a technical artifact, not production adoption.
+- Analysis proves documented reasoning, not delivery of the system analysed.
+- Client delivery does not prove quantified business impact unless measured and authorised.
+- No inflated metrics, unsupported experience duration or unverified title.
 
 ---
 
-**Principle:** make the value obvious, make the evidence reachable, and never let presentation outrun reality.
+**Less noise. Clearer signal. Traceable proof.**
