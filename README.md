@@ -65,8 +65,8 @@ A small TypeScript implementation that establishes a provider-neutral integratio
 
 ## Education and supplementary learning
 
-- **B.Tech, Computer Science & Engineering (AI/ML)** — MPGI / DBATU, Nanded · 2023–2026.
-- **Diploma in Computer Engineering** — KPCYP / MSBTE, Ambajogai · 2020–2023.
+- **B.Tech, Computer Science & Engineering (AI/ML)** — Matoshri Pratishthan Group of Institutes (MPGI), DBATU, Nanded · 2023–2026.
+- **Diploma in Computer Engineering** — Krushnaji Purushottam Chousalkar Yogeshwari Polytechnic (KPCYP), MSBTE, Ambajogai · 2020–2023.
 - **Additional credentials:** Minor Diploma in BFSI (YCMOU), MS-CIT, Tally ERP, Project Management, SDLC and hands-on AI tools.
 
 ## Professional direction
