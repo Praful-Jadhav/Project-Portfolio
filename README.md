@@ -1,75 +1,80 @@
 # Praful Sushil Jadhav — Professional Portfolio
 
-> **Business Systems & Implementation | Business Process Analysis | Technology Operations**
+> **Business Operations & Technology Implementation | Cross-Functional Coordination | Business Systems**
 
-This is the public presentation layer for selected professional evidence. It is designed to help recruiters and hiring managers assess one thing quickly:
+Pune, Maharashtra, India · [Professional email](mailto:prafuljadhav701@gmail.com) · [LinkedIn](https://linkedin.com/in/praful-jadhav-882a4b215)
 
-> **Can I understand a business problem, translate it into a clear workflow or system requirement, coordinate delivery, and validate what was done?**
+## Professional value
 
-## Current professional direction
+I work at the intersection of business operations and technology. My contribution is to understand how work happens, clarify what is needed, connect the people involved, translate operational requirements into technical discussions, coordinate execution and keep issues moving toward a verified outcome.
 
-**Primary:** Implementation Analyst · Associate Implementation Consultant · Business Systems Analyst
+My foundation combines Computer Science education with part-time customer-facing technical services, an R&D internship and a technology operations internship.
 
-**Adjacent:** ERP / CRM Functional Support · Business Process Analyst · Business Operations / Process Analyst · Solutions Delivery / Project Operations Analyst
+## How I contribute
 
-**Work preference:** India-wide remote first; Pune hybrid where on-site attendance is limited, predictable and worth the commute.
-
-**Industries:** B2B SaaS, ERP / CRM, business software, fintech and technology-enabled operations.
-
-## Value proposition
-
-I connect business requirements, operational workflows and technical delivery. My experience and project evidence cover ERP workflow coordination, R&D support, day-to-day technology operations, program and training coordination, service delivery and systems analysis.
-
-I am not presenting myself as a senior enterprise architect, a production AI/ML engineer or a code-first software developer. My professional value is in understanding the problem, making requirements and dependencies visible, coordinating stakeholders and supporting practical execution.
-
-## Selected proof
-
-### 1. Business and Technology Analysis
-
-**Signal:** structured analysis, requirements thinking, system boundaries, dependencies and implementation trade-offs.
-
-The repository documents analysis of a historical modular application framework. It is analysis evidence—not a claim that the original application was fully implemented or deployed.
-
-→ [Read the analysis](https://github.com/Praful-Jadhav/Research-Business_analysis)
-
-### 2. Openmind — Provider-neutral Connection Registry
-
-**Signal:** applied technical understanding and disciplined scope.
-
-The current increment implements a typed TypeScript connection model and registry, with validation, capability normalisation, provider/capability lookup, duplicate-registration protection, lifecycle operations and automated tests. It has been locally tested, not deployed or production-validated.
-
-→ [Inspect Openmind](https://github.com/Praful-Jadhav/Project-Openmind)
-
-### 3. Founder-led digital service delivery
-
-**Signal:** customer-facing scope, delivery and handover.
-
-A completed hospitality engagement involved a single-page business website, Google Business Profile setup/optimisation work and deployment checks. The client identity remains private. No traffic, ranking, lead, booking or revenue-uplift claim is made.
+| Capability | Practical evidence |
+|---|---|
+| Business workflow understanding | Analysed operating workflows and supported ERP planning at Adroit Engineering. |
+| Cross-functional coordination | Worked across internal stakeholders, senior management, technical teams, other departments and external ERP developers. |
+| Business-to-technology translation | Helped turn operational processes and requirements into clear technical inputs for developers. |
+| Customer-facing delivery | At SP System Support, handled on-site customer interactions and coordinated hardware/software technical services. |
+| Operational continuity | At High-Tech, carried out routine system checks, issue identification, troubleshooting and follow-up. |
+| Leadership and event execution | Supported hackathons, competitions, institutional events and DIPEX event operations. |
 
 ## Experience
 
-- **Adroit Engineering — Research & Development Officer Intern (Nov 2024–Aug 2025):** ERP workflow coordination, process mapping support, validation tracking, documentation and stakeholder updates.
-- **Hightech / operations and training assignments (2025–2026):** scheduling, resource coordination, program operations, user/learner support, follow-ups and operational records. Exact employer relationship and chronology are not represented as a continuous full-time role.
-- **Technical operations (from Jul 2026):** practical IT operations, troubleshooting, maintenance and issue follow-up. Formal designation and employing entity require current documentary confirmation.
-- **IGM Computers — earlier part-time work during studies:** technical support, system setup, troubleshooting and training/lab assistance.
+### High-Tech — Technology Operations (Internship)
+**August 2025 – December 2026**
 
-## Education
+Supported routine technology operations, IT infrastructure checks, system reviews, issue identification, troubleshooting and operational continuity. The role heading is a functional description; no formal designation was assigned.
 
-- **B.Tech, Computer Science & Engineering (CSE — AI/ML), completed 2026**
-- **Diploma, Computer Engineering, 2020–2023**
+### Adroit Engineering — Research & Development Officer Intern
+**November 2024 – August 2025**
 
-## Work method
+Worked across business and technical stakeholders during ERP planning and internal project coordination. Analysed active workflows, clarified requirements, supported translation of business operations into technical requirements, coordinated with external developers and maintained follow-through on project activities.
 
-**Context → problem → current state → requirements → options → trade-offs → recommendation → coordination → validation.**
+### SP System Support — Client-Facing Technical Services & Operations (Part-Time)
+**April 2021 – September 2023**
 
-## Evidence discipline
+Handled customer-facing and on-site technical service interactions, understood customer issues, coordinated hardware/software services, supported troubleshooting and system setup, and followed service issues through completion. Undertaken part-time alongside Diploma studies; title is a functional description.
 
-- Observed, proposed, implemented, tested and validated are different statuses.
-- Code and tests prove a technical artifact, not production adoption.
-- Analysis proves documented reasoning, not delivery of the system analysed.
-- Client delivery does not prove quantified business impact unless measured and authorised.
-- No inflated metrics, unsupported experience duration or unverified title.
+## Leadership and campus involvement
+
+- **SGGS Nanded Hackathon:** team coordination, task organisation, collaborative problem-solving and project presentation.
+- **IIT Bombay Techfest — Meshmerize:** robotics competition participation and iterative hands-on experimentation.
+- **MPGI events:** volunteer/event coordination for institutional hackathon and chess activities; logistics, registrations, participant support and sponsorship coordination.
+- **DIPEX — Terna College, Mumbai:** event support and management, exposure to technical and non-technical projects, interaction with company judges and professional networking.
+
+## Selected proof of work
+
+### Business & Technology Analysis
+[Research-Business_analysis](https://github.com/Praful-Jadhav/Research-Business_analysis)
+
+A structured analysis of a modular business-systems framework: capability decomposition, workflow and system boundaries, dependencies, coupling/governance risks, trade-offs and a phased implementation direction.
+
+**What it demonstrates:** analytical thinking, requirements reasoning, systems understanding and decision support.
+
+### Openmind — Provider-Neutral Connection Registry
+[Project-Openmind](https://github.com/Praful-Jadhav/Project-Openmind)
+
+A small TypeScript implementation that establishes a provider-neutral integration boundary with typed models, validation, capability normalisation, lookup and lifecycle behaviour. The current increment has been locally tested.
+
+**What it demonstrates:** technical fluency, integration concepts, disciplined scope, validation and ability to turn a system concept into inspectable work.
+
+**Evidence boundary:** Openmind is not described as production-deployed or commercially adopted. Analysis work is not described as implementation of the entire framework analysed.
+
+## Education and supplementary learning
+
+- **B.Tech, Computer Science & Engineering (AI/ML)** — MPGI / DBATU, Nanded · 2023–2026.
+- **Diploma in Computer Engineering** — KPCYP / MSBTE, Ambajogai · 2020–2023.
+- **Additional credentials:** Minor Diploma in BFSI (YCMOU), MS-CIT, Tally ERP, Project Management, SDLC and hands-on AI tools.
+
+## Professional direction
+
+Business Operations · Business Systems · Technology Implementation · Business Process Analysis · Project / Program Coordination · PMO / Delivery Operations · Customer Success Operations.
+
+**Working method:** Context → requirements → stakeholders → coordination → execution → validation → communication.
 
 ---
 
-**Less noise. Clearer signal. Traceable proof.**
+*This portfolio presents selected, explainable evidence. It distinguishes experience, analysis, implementation and locally tested work without implying unsupported seniority or business outcomes.*
